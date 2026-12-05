@@ -180,10 +180,11 @@ body {
 /* SVG wrapper */
 .svg-wrapper {
   width: 100%;
+  background: var(--bg-color);
 }
 
 .svg-wrapper > svg {
-  background: var(--bg-color);
+  background: transparent;
 }
 
 /* Fade-in animation for new SVG elements (opacity only, no transform) */
