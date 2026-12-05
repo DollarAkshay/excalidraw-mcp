@@ -42,22 +42,13 @@ html, body, #root {
   overflow: hidden;
 }
 
-/* Light theme (default) */
-:root {
-  --text-color: #1a1a1a;
-  --text-muted: #666666;
-  --border-color: #e5e5e5;
-  --bg-color: #ffffff;
-}
-
 /* Dark theme */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --text-color: #e5e5e5;
-    --text-muted: #a0a0a0;
-    --border-color: #444444;
-    --bg-color: #1a1a1a;
-  }
+:root {
+  color-scheme: dark;
+  --text-color: #e5e5e5;
+  --text-muted: #a0a0a0;
+  --border-color: #444444;
+  --bg-color: #1a1a1a;
 }
 
 body {
@@ -126,9 +117,9 @@ body {
   justify-content: center;
   gap: 0.5rem;
   height: 28px;
-  color: rgba(0, 0, 0, 0.95);
+  color: var(--text-color);
   padding: 2px 8px;
-  background: rgba(255, 255, 255, 0.6);
+  background: rgba(48, 48, 48, 0.85);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   border: none;
@@ -140,8 +131,8 @@ body {
 }
 
 .app-button:hover {
-  color: rgba(0, 0, 0, 0.7);
-  background: rgba(255, 255, 255, 0.8);
+  color: #ffffff;
+  background: rgba(64, 64, 64, 0.95);
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
 }
 
@@ -192,7 +183,7 @@ body {
 }
 
 .svg-wrapper > svg {
-  background: #ffffff;
+  background: var(--bg-color);
 }
 
 /* Fade-in animation for new SVG elements (opacity only, no transform) */
